@@ -1,0 +1,1 @@
+Na ficha 1`3 aprendemos a fazer paginas com conteudo dinamico em ajax , xml usando javascript
