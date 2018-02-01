@@ -1,0 +1,1 @@
+Na ficha 3 tentamos replicar o site da universidade usando o flexbox para modernizar o website
