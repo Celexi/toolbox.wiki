@@ -1,0 +1,1 @@
+Na ficha 6 aprendemos a alterar os flex items para cores diferentes e propriedades
