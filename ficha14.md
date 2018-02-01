@@ -1,0 +1,1 @@
+na ficha 14 continuamos com javascript, usando jquery, e usando vuejs para interacoes com rato e teclado
