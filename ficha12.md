@@ -1,0 +1,1 @@
+na ficha 12 aprendemos e praticamos com javascript, bibliotecas de javascript 
