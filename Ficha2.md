@@ -1,0 +1,1 @@
+Na ficha 2 aprendemos a fazer responsive design com flexbox
