@@ -1,0 +1,1 @@
+Na ficha 8 criamos um website da uma com responsive design
