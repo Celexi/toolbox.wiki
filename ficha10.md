@@ -1,0 +1,1 @@
+A ficha 10 foi semelhante a  em que fizemos exercicios com flexboxes e bootstrap
